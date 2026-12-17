@@ -12,12 +12,14 @@ Data on data centers in VA was pulled from Piedmont Environmental Councils Exist
 Data on drought status will be pulled from DEQ's Daily Drought summary. *https://www.deq.virginia.gov/water/water-quantity/drought* . Currently, that data changes frequently so I plan to select when to pull the data from the archives after some additional data cleaning occurs. 
 Data on Groundwater Management areas is pulled from the Commonwealth of Virginia's regulations listed here: *https://law.lis.virginia.gov/admincodefull/title9/agency25/chapter600/*. This is a list of groundwater management areas that identify the area by county and if it is the whole county or only east of Route 95. I plan to use this for mapping purposes. 
 
+I will be comparing all of the aforementioned datasets at the locality level. This is county/city level in Virginia. Our cities are treated as counties. I will be comparing localities' data center counts and average acres to the proportion of races, genders, and income levels. I will be comparing these data center counts to the localities groundwater and surface water withdrawals, drought status, and if they are in a groundwater management area. This will show if data centers are clustering in areas with limited water resources, and if specific populations are bearing the brunt of these data centers. I plan to use all of the locality data to make maps for visual comparison as well. 
+
 Script order: scripts 1-6 of data cleaning, i.e. 1_data_cleaning... must be run before the 1_EDA... data set. The EDA script requires the clean data sets created in the data cleaning scripts. 
 
 All scripts contian information in line with the goal of the script and specific steps. All data has been saved in its raw form, as it was originally when pulled from websites. Only the 2025 Annual Water Resources Report and Groundwater management data had to be transformed first. The 2025 Annual Water Report was a PDF that I used adobePro to transform into a CSV file. The groundwater management data I wrote into a data frame directly from the regulations paragraph they were listed in. 
 
 
-Data sets meta data: 
+Data sets meta data: This will be updated after EDA is complete. 
 
 Data organization will be: 
 ```
